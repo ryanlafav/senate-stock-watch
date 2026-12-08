@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:19:27.355243+00:00",
+  "generated_at": "2026-12-08T00:45:06.451299+00:00",
   "source": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
   "members": [
     {
@@ -14,19 +14,6 @@
       "state_rank": "junior",
       "term_start": "2025-01-03",
       "term_end": "2031-01-03"
-    },
-    {
-      "bioguide_id": "A000383",
-      "first_name": "Alan",
-      "last_name": "Armstrong",
-      "official_full_name": "Alan Armstrong",
-      "chamber": "senate",
-      "party": "R",
-      "party_full": "Republican",
-      "state": "OK",
-      "state_rank": "junior",
-      "term_start": "2026-03-24",
-      "term_end": "2027-01-03"
     },
     {
       "bioguide_id": "B001230",
@@ -508,6 +495,19 @@
       "state_rank": "senior",
       "term_start": "2025-01-03",
       "term_end": "2031-01-03"
+    },
+    {
+      "bioguide_id": "H001082",
+      "first_name": "Kevin",
+      "last_name": "Hern",
+      "official_full_name": "Kevin Hern",
+      "chamber": "senate",
+      "party": "R",
+      "party_full": "Republican",
+      "state": "OK",
+      "state_rank": "junior",
+      "term_start": "2026-11-30",
+      "term_end": "2027-01-03"
     },
     {
       "bioguide_id": "H000273",

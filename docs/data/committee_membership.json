@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:19:27.355243+00:00",
+  "generated_at": "2026-12-08T00:45:06.451299+00:00",
   "source": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/committee-membership-current.yaml",
   "memberships": [
     {
@@ -162,13 +162,6 @@
       "rank": 5,
       "title": null,
       "party": "minority"
-    },
-    {
-      "committee_id": "SLIA",
-      "bioguide_id": "A000383",
-      "rank": 6,
-      "title": null,
-      "party": "majority"
     },
     {
       "committee_id": "SLIN",
@@ -2346,13 +2339,6 @@
       "rank": 11,
       "title": null,
       "party": "minority"
-    },
-    {
-      "committee_id": "SSHR",
-      "bioguide_id": "A000383",
-      "rank": 12,
-      "title": null,
-      "party": "majority"
     },
     {
       "committee_id": "SSJU",
